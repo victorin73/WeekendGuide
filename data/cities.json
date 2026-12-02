@@ -1,0 +1,47 @@
+[
+  {
+    "id": "cluj-napoca",
+    "name": "Cluj-Napoca",
+    "status": "planned"
+  },
+  {
+    "id": "sibiu",
+    "name": "Sibiu",
+    "status": "planned"
+  },
+  {
+    "id": "brasov",
+    "name": "Brasov",
+    "status": "planned"
+  },
+  {
+    "id": "constanta",
+    "name": "Constanta",
+    "status": "planned"
+  },
+  {
+    "id": "alba-iulia",
+    "name": "Alba Iulia",
+    "status": "planned"
+  },
+  {
+    "id": "targu-mures",
+    "name": "Targu Mures",
+    "status": "planned"
+  },
+  {
+    "id": "medias",
+    "name": "Medias",
+    "status": "planned"
+  },
+  {
+    "id": "suceava",
+    "name": "Suceava",
+    "status": "planned"
+  },
+  {
+    "id": "iasi",
+    "name": "Iasi",
+    "status": "planned"
+  }
+]
