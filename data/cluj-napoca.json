@@ -1,0 +1,132 @@
+{
+  "id": "cluj-napoca",
+  "name": "Cluj-Napoca",
+  "sources": [
+    "https://visitcluj.ro/",
+    "https://visitcluj.ro/touris_spots/best-of/",
+    "https://clujtourism.ro/en/portfolio/cetatuia-citadel-park/",
+    "https://clujtourism.ro/en/museums/"
+  ],
+  "attractions": [
+    {
+      "id": "unirii",
+      "name": "Piața Unirii",
+      "category": "Istorie",
+      "minutes": 20,
+      "lat": 46.7695,
+      "lon": 23.5899,
+      "story": "Începe turul în centrul istoric. Privește ansamblul pieței, biserica gotică și monumentul lui Matia Corvin.",
+      "source": "https://visitcluj.ro/"
+    },
+    {
+      "id": "mihail",
+      "name": "Biserica Sfântul Mihail",
+      "category": "Istorie",
+      "minutes": 30,
+      "lat": 46.7698,
+      "lon": 23.5898,
+      "story": "Biserica gotică amintește de Clujul medieval. Observă proporțiile turnului și detaliile portalurilor; respectă slujbele în timpul vizitei.",
+      "source": "https://visitcluj.ro/"
+    },
+    {
+      "id": "arta",
+      "name": "Muzeul de Artă – Palatul Bánffy",
+      "category": "Muzee",
+      "minutes": 60,
+      "lat": 46.7704,
+      "lon": 23.5905,
+      "story": "Palatul baroc găzduiește colecții de artă. Compară arhitectura fațadei cu cea a bisericii din piață.",
+      "source": "https://visitcluj.ro/"
+    },
+    {
+      "id": "muzeului",
+      "name": "Piața Muzeului",
+      "category": "Istorie",
+      "minutes": 20,
+      "lat": 46.7714,
+      "lon": 23.5874,
+      "story": "Descoperă atmosfera străzilor vechi și monumentul Carolina. Este un loc potrivit pentru o pauză în centrul istoric.",
+      "source": "https://visitcluj.ro/"
+    },
+    {
+      "id": "matei",
+      "name": "Casa Matei Corvin",
+      "category": "Istorie",
+      "minutes": 15,
+      "lat": 46.771,
+      "lon": 23.588,
+      "story": "Casa amintește de locul nașterii regelui Matia Corvin. Admiră exteriorul clădirii istorice.",
+      "source": "https://visitcluj.ro/"
+    },
+    {
+      "id": "etno",
+      "name": "Muzeul Etnografic al Transilvaniei",
+      "category": "Muzee",
+      "minutes": 60,
+      "lat": 46.7692,
+      "lon": 23.5868,
+      "story": "Explorează cultura tradițională a Transilvaniei prin obiecte, port și meșteșuguri.",
+      "source": "https://visitcluj.ro/"
+    },
+    {
+      "id": "cetatuia",
+      "name": "Cetățuia",
+      "category": "Natură",
+      "minutes": 45,
+      "lat": 46.7766,
+      "lon": 23.5827,
+      "story": "Urcă pe dealul unde se afla fortificația habsburgică din secolul al XVIII-lea. Panorama permite observarea centrului și a văii Someșului. Atenție la pante și gheață.",
+      "source": "https://visitcluj.ro/"
+    },
+    {
+      "id": "parc",
+      "name": "Parcul Central",
+      "category": "Natură",
+      "minutes": 45,
+      "lat": 46.7689,
+      "lon": 23.5776,
+      "story": "Aleile, lacul și clădirea Casino formează un spațiu de recreere potrivit pentru o plimbare liniștită.",
+      "source": "https://visitcluj.ro/"
+    },
+    {
+      "id": "botanica",
+      "name": "Grădina Botanică Alexandru Borza",
+      "category": "Natură",
+      "minutes": 90,
+      "lat": 46.7615,
+      "lon": 23.5884,
+      "story": "Grădina universitară, fondată în 1920, oferă colecții de plante și spații tematice. Verifică accesul sezonier la sere.",
+      "source": "https://visitcluj.ro/"
+    },
+    {
+      "id": "catedrala",
+      "name": "Catedrala Mitropolitană",
+      "category": "Istorie",
+      "minutes": 25,
+      "lat": 46.7711,
+      "lon": 23.5967,
+      "story": "Catedrala ridicată între 1923 și 1933 domină Piața Avram Iancu. Observă inspirația bizantină a arhitecturii.",
+      "source": "https://visitcluj.ro/"
+    },
+    {
+      "id": "bastion",
+      "name": "Bastionul Croitorilor",
+      "category": "Istorie",
+      "minutes": 20,
+      "lat": 46.7676,
+      "lon": 23.5965,
+      "story": "Bastionul păstrează memoria sistemului defensiv medieval. Privește zidurile și imaginează-ți limitele vechiului oraș.",
+      "source": "https://visitcluj.ro/"
+    },
+    {
+      "id": "ubb",
+      "name": "Universitatea Babeș-Bolyai",
+      "category": "Istorie",
+      "minutes": 15,
+      "lat": 46.7671,
+      "lon": 23.5905,
+      "story": "Clădirea universității de pe strada Mihail Kogălniceanu ilustrează rolul Clujului ca centru academic.",
+      "source": "https://visitcluj.ro/"
+    }
+  ]
+}
