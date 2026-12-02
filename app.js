@@ -78,7 +78,7 @@ function empty(message, action, label) {
 }
 
 async function loadJSON(file) {
-  const response = await fetch(file);
+  const response = await fetch(file, { cache: 'no-cache' });
   if (!response.ok) throw new Error(`${file}: ${response.status}`);
   return response.json();
 }
