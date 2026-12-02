@@ -2,7 +2,8 @@
   {
     "id": "cluj-napoca",
     "name": "Cluj-Napoca",
-    "status": "planned"
+    "status": "available",
+    "file": "data/cluj-napoca.json"
   },
   {
     "id": "sibiu",
