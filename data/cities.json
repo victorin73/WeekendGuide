@@ -12,12 +12,12 @@
   },
   {
     "id": "brasov",
-    "name": "Brasov",
+    "name": "Brașov",
     "status": "planned"
   },
   {
     "id": "constanta",
-    "name": "Constanta",
+    "name": "Constanța",
     "status": "planned"
   },
   {
@@ -27,12 +27,12 @@
   },
   {
     "id": "targu-mures",
-    "name": "Targu Mures",
+    "name": "Târgu Mureș",
     "status": "planned"
   },
   {
     "id": "medias",
-    "name": "Medias",
+    "name": "Mediaș",
     "status": "planned"
   },
   {
@@ -42,7 +42,7 @@
   },
   {
     "id": "iasi",
-    "name": "Iasi",
+    "name": "Iași",
     "status": "planned"
   }
 ]

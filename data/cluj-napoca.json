@@ -1,132 +1,365 @@
 {
   "id": "cluj-napoca",
   "name": "Cluj-Napoca",
-  "sources": [
-    "https://visitcluj.ro/",
-    "https://visitcluj.ro/touris_spots/best-of/",
-    "https://clujtourism.ro/en/portfolio/cetatuia-citadel-park/",
-    "https://clujtourism.ro/en/museums/"
-  ],
   "attractions": [
     {
       "id": "unirii",
       "name": "Piața Unirii",
       "category": "Istorie",
       "minutes": 20,
-      "lat": 46.7695,
-      "lon": 23.5899,
-      "story": "Începe turul în centrul istoric. Privește ansamblul pieței, biserica gotică și monumentul lui Matia Corvin.",
-      "source": "https://visitcluj.ro/"
+      "lat": 46.76939,
+      "lon": 23.58982,
+      "story": "Privește cum se întâlnesc mai multe epoci în aceeași piață. În jurul bisericii gotice se aliniază foste palate nobiliare, iar în fața bisericii se află statuia ecvestră a regelui Matia Corvin. În Evul Mediu, aceasta era piața mare a orașului.",
+      "address": "Piața Unirii",
+      "hours": "Spațiu public în aer liber",
+      "price": "Acces gratuit",
+      "sources": [
+        {
+          "label": "VisitCluj",
+          "url": "https://visitcluj.ro/tourist_spot/piata-unirii/"
+        },
+        {
+          "label": "VisitCluj",
+          "url": "https://visitcluj.ro/tourist_spot/ansamblul-monumental-matia-corvin/"
+        }
+      ],
+      "photo": {
+        "url": "./assets/photos/unirii.webp",
+        "author": "Marcmiquel",
+        "page": "https://commons.wikimedia.org/wiki/File:Pia%C8%9Ba_unirii_Cluj_Napoca.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "audio": "./assets/audio/unirii.mp3"
     },
     {
       "id": "mihail",
       "name": "Biserica Sfântul Mihail",
       "category": "Istorie",
       "minutes": 30,
-      "lat": 46.7698,
-      "lon": 23.5898,
-      "story": "Biserica gotică amintește de Clujul medieval. Observă proporțiile turnului și detaliile portalurilor; respectă slujbele în timpul vizitei.",
-      "source": "https://visitcluj.ro/"
+      "lat": 46.7698959,
+      "lon": 23.5896003,
+      "story": "Ridică privirea spre turnul neogotic al Bisericii Sfântul Mihail. A fost construit în secolul al nouăsprezecelea, la câteva sute de ani după corpul gotic al bisericii. Pe portalul vestic, caută relieful în care arhanghelul Mihail se luptă cu balaurul.",
+      "address": "Piața Unirii, nr. 0",
+      "hours": "Luni–vineri 09:00–13:00 și 15:00–18:00",
+      "price": "Exterior gratuit. Pentru acces în interior, consultă parohia.",
+      "sources": [
+        {
+          "label": "VisitCluj",
+          "url": "https://visitcluj.ro/tourist_spot/biserica-romano-catolica-sfantul-mihail-2/"
+        }
+      ],
+      "photo": {
+        "url": "./assets/photos/mihail.webp",
+        "author": "Stephen McClain from San Jose, CA",
+        "page": "https://commons.wikimedia.org/wiki/File:Cluj-Napoca_Saint_Michael_Church.jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "audio": "./assets/audio/mihail.mp3",
+      "note": "VisitCluj publică intervale pentru zilele lucrătoare. În weekend și în timpul slujbelor, verifică accesul înainte de vizită."
     },
     {
       "id": "arta",
       "name": "Muzeul de Artă – Palatul Bánffy",
       "category": "Muzee",
       "minutes": 60,
-      "lat": 46.7704,
-      "lon": 23.5905,
-      "story": "Palatul baroc găzduiește colecții de artă. Compară arhitectura fațadei cu cea a bisericii din piață.",
-      "source": "https://visitcluj.ro/"
+      "lat": 46.77039,
+      "lon": 23.59051,
+      "story": "Palatul Bánffy, cunoscut pentru fațada sa barocă, găzduiește Muzeul de Artă. Acordă-ți câteva clipe în piață pentru a vedea cum fațada palatului contrastează cu biserica gotică. În interior, galeria permanentă reunește lucrări de pictură, sculptură și artă decorativă.",
+      "address": "Piața Unirii, nr. 30",
+      "hours": "Miercuri–duminică 10:00–17:00, ultima intrare la 16:30",
+      "price": "Expoziția permanentă: 16 lei/adult. Expoziții temporare: 12 lei/adult. La tarife se adaugă timbrul Crucii Roșii de 1%.",
+      "sources": [
+        {
+          "label": "Palatul Bánffy",
+          "url": "https://www.macluj.ro/palatul-banffy"
+        },
+        {
+          "label": "Programul muzeului",
+          "url": "https://www.macluj.ro/program-de-vizitare"
+        },
+        {
+          "label": "Bilete și reduceri",
+          "url": "https://www.macluj.ro/acces?locale=ro"
+        }
+      ],
+      "photo": {
+        "url": "./assets/photos/arta.webp",
+        "author": "Wikizoli",
+        "page": "https://commons.wikimedia.org/wiki/File:Palatul_B%C3%A1nffy_Cluj-Napoca.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "audio": "./assets/audio/arta.mp3"
     },
     {
       "id": "muzeului",
       "name": "Piața Muzeului",
       "category": "Istorie",
       "minutes": 20,
-      "lat": 46.7714,
-      "lon": 23.5874,
-      "story": "Descoperă atmosfera străzilor vechi și monumentul Carolina. Este un loc potrivit pentru o pauză în centrul istoric.",
-      "source": "https://visitcluj.ro/"
+      "lat": 46.771644,
+      "lon": 23.5872448,
+      "story": "În Evul Mediu, locul era cunoscut drept Piața Mică. Astăzi este o zonă pietonală. Oprește-te lângă obeliscul Carolina, apoi privește către biserica franciscană. Numele de astăzi vine de la Muzeul Național de Istorie a Transilvaniei, aflat în colțul vestic.",
+      "address": "Piața Muzeului",
+      "hours": "Spațiu public în aer liber",
+      "price": "Acces gratuit",
+      "sources": [
+        {
+          "label": "VisitCluj",
+          "url": "https://visitcluj.ro/tourist_spot/piata-muzeului/"
+        },
+        {
+          "label": "VisitCluj",
+          "url": "https://visitcluj.ro/tourist_spot/obeliscul-carolina-2/"
+        }
+      ],
+      "photo": {
+        "url": "./assets/photos/muzeului.webp",
+        "author": "Chainwit.",
+        "page": "https://commons.wikimedia.org/wiki/File:Cluj-Napoca_-_Pia%C8%9Ba_Muzeului_(2023).jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "audio": "./assets/audio/muzeului.mp3"
     },
     {
       "id": "matei",
       "name": "Casa Matei Corvin",
       "category": "Istorie",
       "minutes": 15,
-      "lat": 46.771,
-      "lon": 23.588,
-      "story": "Casa amintește de locul nașterii regelui Matia Corvin. Admiră exteriorul clădirii istorice.",
-      "source": "https://visitcluj.ro/"
+      "lat": 46.771118,
+      "lon": 23.5875859,
+      "story": "Casa gotică din secolul al cincisprezecelea este cunoscută ca locul nașterii regelui Matia Corvin. O poți recunoaște după fațada de piatră și portalul de la stradă. Clădirea este folosită astăzi de Universitatea de Artă și Design.",
+      "address": "Str. Matei Corvin, nr. 6",
+      "hours": "Vizită la exterior",
+      "price": "Exterior gratuit",
+      "sources": [
+        {
+          "label": "VisitCluj",
+          "url": "https://visitcluj.ro/tourist_spot/casa-matia-corvin/"
+        }
+      ],
+      "photo": {
+        "url": "./assets/photos/matei.webp",
+        "author": "Chainwit.",
+        "page": "https://commons.wikimedia.org/wiki/File:Casa_Matia_Corvin,_Cluj-Napoca_(2023).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "audio": "./assets/audio/matei.mp3"
     },
     {
       "id": "etno",
       "name": "Muzeul Etnografic al Transilvaniei",
       "category": "Muzee",
       "minutes": 60,
-      "lat": 46.7692,
-      "lon": 23.5868,
-      "story": "Explorează cultura tradițională a Transilvaniei prin obiecte, port și meșteșuguri.",
-      "source": "https://visitcluj.ro/"
+      "lat": 46.7690078,
+      "lon": 23.5866863,
+      "story": "În Palatul Reduta, unde se țineau odinioară baluri și concerte, muzeul prezintă astăzi porturi, unelte și obiecte din gospodăriile transilvănene. Caută un obiect a cărui întrebuințare n-ai putea-o ghici din prima. Aici se află expoziția din clădire, iar parcul etnografic se vizitează separat.",
+      "address": "Str. Memorandumului, nr. 21",
+      "hours": "Miercuri–duminică 10:00–18:00",
+      "price": "Acces cu bilet. Confirmă tariful curent la muzeu.",
+      "sources": [
+        {
+          "label": "Palatul Reduta",
+          "url": "https://www.muzeul-etnografic.ro/palatul-reduta/"
+        },
+        {
+          "label": "Program și regulament",
+          "url": "https://www.muzeul-etnografic.ro/regulament-vizitare-sectia-pavilionara/"
+        },
+        {
+          "label": "Contact muzeu",
+          "url": "https://www.muzeul-etnografic.ro/contact/"
+        },
+        {
+          "label": "VisitCluj",
+          "url": "https://visitcluj.ro/tourist_spot/muzeul-etnografic-al-transilvaniei/"
+        }
+      ],
+      "photo": {
+        "url": "./assets/photos/etno.webp",
+        "author": "Attila Terbócs",
+        "page": "https://commons.wikimedia.org/wiki/File:Kolozsv%C3%A1r_Redut.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "audio": "./assets/audio/etno.mp3",
+      "note": "Tarifele publicate în ghidurile turistice diferă. Unele expoziții și evenimente pot avea tarif propriu."
     },
     {
       "id": "cetatuia",
       "name": "Cetățuia",
       "category": "Natură",
       "minutes": 45,
-      "lat": 46.7766,
-      "lon": 23.5827,
-      "story": "Urcă pe dealul unde se afla fortificația habsburgică din secolul al XVIII-lea. Panorama permite observarea centrului și a văii Someșului. Atenție la pante și gheață.",
-      "source": "https://visitcluj.ro/"
+      "lat": 46.77538,
+      "lon": 23.58343,
+      "story": "De pe dealul Cetățuia poți urmări cursul Someșului Mic și poți căuta turnurile din centrul vechi. Aici se afla fortificația construită în epoca habsburgică, în secolul al optsprezecelea. Panorama ajută să vezi cât de aproape sunt unele de altele opririle din centrul orașului.",
+      "address": "Parcul Cetățuia, cartierul Gruia",
+      "hours": "Spațiu public în aer liber",
+      "price": "Acces gratuit",
+      "sources": [
+        {
+          "label": "VisitCluj",
+          "url": "https://visitcluj.ro/tourist_spot/parcul-cetatuia/"
+        }
+      ],
+      "photo": {
+        "url": "./assets/photos/cetatuia.webp",
+        "author": "Choinowski",
+        "page": "https://commons.wikimedia.org/wiki/File:Cluj-Napoca_as_seen_from_Cet%C4%83%C8%9Buia_Park.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "audio": "./assets/audio/cetatuia.mp3",
+      "note": "Accesul presupune o urcare. Unele variante au scări sau porțiuni abrupte."
     },
     {
       "id": "parc",
       "name": "Parcul Central",
       "category": "Natură",
       "minutes": 45,
-      "lat": 46.7689,
-      "lon": 23.5776,
-      "story": "Aleile, lacul și clădirea Casino formează un spațiu de recreere potrivit pentru o plimbare liniștită.",
-      "source": "https://visitcluj.ro/"
+      "lat": 46.76891,
+      "lon": 23.5796,
+      "story": "Urmează aleea principală printre arbori până la lacul Chios. Parcul a fost amenajat pentru promenadă în secolul al nouăsprezecelea. Lângă lac, clădirea Casino, pavilionul și fântâna fac parte din ansamblul proiectat de arhitectul Lajos Pákei.",
+      "address": "Parcul Central „Simion Bărnuțiu”",
+      "hours": "Spațiu public în aer liber",
+      "price": "Acces gratuit",
+      "sources": [
+        {
+          "label": "VisitCluj",
+          "url": "https://visitcluj.ro/tourist_spot/parcul-central-simion-barnutiu/"
+        }
+      ],
+      "photo": {
+        "url": "./assets/photos/parc.webp",
+        "author": "Catalinaandronache",
+        "page": "https://commons.wikimedia.org/wiki/File:Chios_Casino_at_Night,_Cluj-Napoca,_Romania.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "audio": "./assets/audio/parc.mp3",
+      "note": "Tarifele și programul activităților din parc pot diferi de accesul la alei."
     },
     {
       "id": "botanica",
       "name": "Grădina Botanică Alexandru Borza",
       "category": "Natură",
       "minutes": 90,
-      "lat": 46.7615,
-      "lon": 23.5884,
-      "story": "Grădina universitară, fondată în 1920, oferă colecții de plante și spații tematice. Verifică accesul sezonier la sere.",
-      "source": "https://visitcluj.ro/"
+      "lat": 46.7626532,
+      "lon": 23.5886855,
+      "story": "Grădina lui Alexandru Borza a fost înființată în anul o mie nouă sute douăzeci și deschisă publicului cinci ani mai târziu. În grădina japoneză, pornește de la pod și privește cum apa, pietrele și plantele formează peisajul. Lasă timp și pentru sere, dacă sunt deschise.",
+      "address": "Str. Republicii, nr. 42",
+      "hours": "Deschis zilnic, cu program sezonier. În noiembrie–decembrie 2026: 09:00–17:00, casa de bilete până la 16:00.",
+      "price": "21 lei/adult cu serele deschise, 14 lei/adult când serele sunt închise. Sunt disponibile tarife reduse și de familie.",
+      "sources": [
+        {
+          "label": "Scurt istoric",
+          "url": "https://gradinabotanica.ubbcluj.ro/scurt-istoric/"
+        },
+        {
+          "label": "Program și sere",
+          "url": "https://gradinabotanica.ubbcluj.ro/gradina-botanica-cluj-program/"
+        },
+        {
+          "label": "Bilete și reduceri",
+          "url": "https://gradinabotanica.ubbcluj.ro/pret-bilete/"
+        }
+      ],
+      "photo": {
+        "url": "./assets/photos/botanica.webp",
+        "author": "NicolaMustone",
+        "page": "https://commons.wikimedia.org/wiki/File:Red_Japanese_bridge_in_the_Alexandru_Borza_Botanical_Garden.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "audio": "./assets/audio/botanica.mp3",
+      "note": "Serele mari au program propriu și se închid pentru întreținere în primele două zile de luni ale lunii. Consultă și excepțiile de sărbători."
     },
     {
       "id": "catedrala",
       "name": "Catedrala Mitropolitană",
       "category": "Istorie",
       "minutes": 25,
-      "lat": 46.7711,
-      "lon": 23.5967,
-      "story": "Catedrala ridicată între 1923 și 1933 domină Piața Avram Iancu. Observă inspirația bizantină a arhitecturii.",
-      "source": "https://visitcluj.ro/"
+      "lat": 46.7719169,
+      "lon": 23.5963565,
+      "story": "Catedrala ortodoxă a fost construită între cele două războaie mondiale. Din piață, urmărește liniile turlelor și compară profilul clădirii cu cel al bisericii gotice din Piața Unirii. Dacă intri în timpul unei slujbe, vizitează în liniște.",
+      "address": "Piața Avram Iancu",
+      "hours": "Exterior accesibil din piață. Pentru interior, verifică accesul în jurul slujbelor.",
+      "price": "Exterior gratuit",
+      "sources": [
+        {
+          "label": "VisitCluj",
+          "url": "https://visitcluj.ro/tourist_spot/catedrala-mitropolitana-ortodoxa-2/"
+        }
+      ],
+      "photo": {
+        "url": "./assets/photos/catedrala.webp",
+        "author": "AkakiBalanchivadze",
+        "page": "https://commons.wikimedia.org/wiki/File:Dormition_of_the_Theotokos_Cathedral,_Cluj-Napoca.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "audio": "./assets/audio/catedrala.mp3"
     },
     {
       "id": "bastion",
       "name": "Bastionul Croitorilor",
       "category": "Istorie",
       "minutes": 20,
-      "lat": 46.7676,
-      "lon": 23.5965,
-      "story": "Bastionul păstrează memoria sistemului defensiv medieval. Privește zidurile și imaginează-ți limitele vechiului oraș.",
-      "source": "https://visitcluj.ro/"
+      "lat": 46.768014,
+      "lon": 23.5975153,
+      "story": "Privește turnul dinspre zid, ca să vezi mai bine cum apăra colțul de sud-est al cetății. În Evul Mediu, întreținerea îi revenea breslei croitorilor. Astăzi, turnul restaurat găzduiește expoziții și evenimente culturale.",
+      "address": "Str. Baba Novac, nr. 35",
+      "hours": "VisitCluj afișează zilnic 10:00–18:00. Verifică programul curent înainte de vizita la interior.",
+      "price": "Exterior gratuit. Pentru expoziții și evenimente, verifică detaliile organizatorului.",
+      "sources": [
+        {
+          "label": "VisitCluj",
+          "url": "https://visitcluj.ro/tourist_spot/turnul-croitorilor/"
+        },
+        {
+          "label": "Centrul de Cultură Urbană",
+          "url": "https://culturaurbana.ro/eveniment/turnul-croitorilor/"
+        }
+      ],
+      "photo": {
+        "url": "./assets/photos/bastion.webp",
+        "author": "Codrin.B",
+        "page": "https://commons.wikimedia.org/wiki/File:Cluj_City_Walls,_Tailors_Bastion_2012.JPG",
+        "license": "CC BY-SA 3.0 ro",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/ro/deed.en"
+      },
+      "audio": "./assets/audio/bastion.mp3"
     },
     {
       "id": "ubb",
       "name": "Universitatea Babeș-Bolyai",
       "category": "Istorie",
       "minutes": 15,
-      "lat": 46.7671,
-      "lon": 23.5905,
-      "story": "Clădirea universității de pe strada Mihail Kogălniceanu ilustrează rolul Clujului ca centru academic.",
-      "source": "https://visitcluj.ro/"
+      "lat": 46.76722,
+      "lon": 23.59093,
+      "story": "Oprește-te în dreptul clădirii centrale a Universității Babeș-Bolyai, pe strada Mihail Kogălniceanu. În această clădire se țin și astăzi cursuri. După ce privești fațada, poți continua pe aceeași stradă către vechile fortificații ale Clujului.",
+      "address": "Str. Mihail Kogălniceanu, nr. 1",
+      "hours": "Vizită la exterior",
+      "price": "Exterior gratuit",
+      "sources": [
+        {
+          "label": "Clădirea centrală UBB",
+          "url": "https://www.cs.ubbcluj.ro/files/orar/2026-1/sali/legenda.html"
+        }
+      ],
+      "photo": {
+        "url": "./assets/photos/ubb.webp",
+        "author": "Andrea.gagyi",
+        "page": "https://commons.wikimedia.org/wiki/File:Sediul_central_al_Universitatii_Babes_Bolyai.jpg",
+        "license": "CC BY-SA 3.0 ro",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/ro/deed.en"
+      },
+      "audio": "./assets/audio/ubb.mp3",
+      "note": "Oprirea din ghid este la exteriorul sediului, pe domeniul public."
     }
-  ]
+  ],
+  "verifiedOn": "2026-12-02"
 }

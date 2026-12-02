@@ -1,2 +1,50 @@
-<!doctype html><html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>WeekendGuide</title><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><style>
-*{box-sizing:border-box}body{margin:0;font:16px system-ui;background:#f3f6f4;color:#183c42}header{background:#183c42;color:white;padding:22px}header h1{margin:0}main{max-width:1000px;margin:auto;padding:16px}nav{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}button,select,input{font:inherit;padding:12px;border:1px solid #a6bcb5;border-radius:10px}button{background:white;color:#183c42;cursor:pointer}button.primary,button[aria-current=true]{background:#17695f;color:white}button:disabled{opacity:.5;cursor:default}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}article{background:white;border:1px solid #d5e0dc;border-radius:14px;padding:16px;margin-bottom:10px}article h3{margin-top:0}small{color:#516c6b}#map{height:320px;border-radius:12px;margin:12px 0}a{color:#17695f}header small{color:white}#status{min-height:24px}button:focus-visible,a:focus-visible{outline:3px solid #e6a530}footer{padding:16px} </style></head><body><header><h1>WeekendGuide</h1><p>Orașul tău. Traseul tău. Poveștile locurilor.</p><small>v0.1 · România</small></header><main><label for="city">Destinație</label> <select id="city"></select><nav id="nav" aria-label="Navigare"><button data-view="discover">Discover</button><button data-view="tour">My Tour</button><button data-view="mode">Tour Mode</button></nav><div id="status" role="status"></div><section id="view"></section><div id="map" aria-label="Harta obiectivelor"></div><footer><a href="https://visitcluj.ro/">Sursa turistică: VisitCluj</a> · Durate și coordonate orientative. Verifică programul înainte de vizită.</footer></main><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script type="module" src="app.js"></script></body></html>
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Descoperă Cluj-Napoca și construiește-ți propriul tur pietonal cu WeekendGuide.">
+  <meta name="theme-color" content="#183c42">
+  <title>WeekendGuide</title>
+  <link rel="stylesheet" href="./vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./vendor/leaflet/leaflet.js"></script>
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <h1>WeekendGuide</h1>
+      <p>Orașul tău. Traseul tău. Poveștile locurilor.</p>
+      <small>v0.1 · România</small>
+    </div>
+  </header>
+  <main class="wrap">
+    <section aria-labelledby="destinations-title">
+      <h2 id="destinations-title">Alege destinația</h2>
+      <div id="featured-cities" class="featured"></div>
+      <div class="city-picker">
+        <label for="city">Toate destinațiile</label>
+        <select id="city" disabled><option>Se încarcă…</option></select>
+      </div>
+    </section>
+    <nav id="nav" aria-label="Navigare">
+      <button type="button" data-view="discover" aria-current="true">Discover</button>
+      <button type="button" data-view="tour">My Tour <span id="tour-count"></span></button>
+      <button type="button" data-view="mode">Tour Mode</button>
+    </nav>
+    <div id="status" role="status"></div>
+    <noscript>Activează JavaScript pentru a folosi ghidul și a construi un tur.</noscript>
+    <section id="view" aria-labelledby="view-title" aria-busy="true">
+      <h2 id="view-title">Se încarcă ghidul…</h2>
+    </section>
+    <section id="map-panel" aria-labelledby="map-title" hidden>
+      <h2 id="map-title">Hartă</h2>
+      <p id="map-caption"></p>
+      <p id="map-warning" class="muted" hidden>Fundalul hărții este indisponibil. Marcajele și linkurile de navigare rămân accesibile.</p>
+      <div id="map" aria-label="Harta obiectivelor"></div>
+    </section>
+    <footer>Duratele și coordonatele sunt orientative. Consultă sursele fiecărui obiectiv înainte de vizită.</footer>
+  </main>
+</body>
+</html>
